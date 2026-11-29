@@ -18,4 +18,6 @@
 - [R13B v69 · ficha e imagen por posición 001–052](Sucesion_R13B_v69/README.md) · [historial de la navegación v54](Sucesion_R13B/README.md).
 - [R13B Addendum v9 · ficha e imagen por posición 001–020](R13B_Addendum_v9/README.md) · [historial de la navegación v2](R13B_Addendum/README.md).
 
-**Estado verificado 2026-11-28:** 72 fichas UTF-8 y 69 PNG RGB de 640 × 360 accesibles en GitHub. R13B v69: 52 posiciones, con las 027, 037 y 039 ocultas sin PNG público; Addendum v9: 20 posiciones visibles. Imágenes idénticas reutilizan su blob SHA de Git. Las versiones anteriores son históricas y no sustituirán estos archivos. Sin ZIP ni cambios de los PPTX.\n\n[Método y reglas de procedencia](https://github.com/nkrikamo/FF_HA_obsidian-vault/blob/main/!!/Prompts_Sucesion_2026-11-17/150_Parear_Imagen_y_Voz_de_Sucesion.md) · [AGENTS](AGENTS.md).
+**Estado verificado 2026-11-28:** 72 fichas UTF-8 y 69 PNG RGB de 640 × 360 accesibles en GitHub. R13B v69: 52 posiciones, con las 027, 037 y 039 ocultas sin PNG público; Addendum v9: 20 posiciones visibles. Imágenes idénticas reutilizan su blob SHA de Git. Las versiones anteriores son históricas y no sustituirán estos archivos. Sin ZIP ni cambios de los PPTX.
+
+[Método y reglas de procedencia](https://github.com/nkrikamo/FF_HA_obsidian-vault/blob/main/!!/Prompts_Sucesion_2026-11-17/150_Parear_Imagen_y_Voz_de_Sucesion.md) · [AGENTS](AGENTS.md).
