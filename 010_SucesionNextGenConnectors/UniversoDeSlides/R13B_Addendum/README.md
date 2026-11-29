@@ -1,26 +1,7 @@
-# R13B_Addendum · navegación por posición
+# R13B Addendum · acceso único a la revisión vigente
 
-**Fuente identificada:** R13B Addendum.pptx, Biblioteca v2. **Publicación por slide: pendiente**; este índice sirve para localizar las posiciones; los PNG/MD extraídos aún no se han transferido y confirmado en la rama pública.
+**Revisión completa y publicada:** [R13B_Addendum_v9 · índice 001–020](../R13B_Addendum_v9/README.md). Fuente v9: 20 fichas y 20 PNG; sin posiciones ocultas. Los originales se conservan en Biblioteca y no hay copias duplicadas en esta carpeta.
 
-| Posición | Título identificador | Estado de imagen |
-|---|---|---|
-| 001 | R13B Addendum | Preparada localmente, pendiente de publicación |
-| 002 | Apertura | Preparada localmente, pendiente de publicación |
-| 003 | Contribución | Preparada localmente, pendiente de publicación |
-| 004 | Identificación | Preparada localmente, pendiente de publicación |
-| 005 | Desarrollo | Preparada localmente, pendiente de publicación |
-| 006 | Continuidad | Preparada localmente, pendiente de publicación |
-| 007 | Aplicación | Preparada localmente, pendiente de publicación |
-| 008 | Otros | Preparada localmente, pendiente de publicación |
-| 009 | Potencial futuro y desempeño actual | Preparada localmente, pendiente de publicación |
-| 010 | Aspiraciones y carrera | Preparada localmente, pendiente de publicación |
-| 011 | Participación y retroalimentación | Preparada localmente, pendiente de publicación |
-| 012 | Preparar talento anticipadamente | Preparada localmente, pendiente de publicación |
-| 013 | Conocer la ruta de carrera | Preparada localmente, pendiente de publicación |
-| 014 | Evidencias para futuros líderes | Preparada localmente, pendiente de publicación |
-| 015 | Decisiones y criterio | Preparada localmente, pendiente de publicación |
-| 016 | Delegar responsabilidades | Preparada localmente, pendiente de publicación |
-| 017 | Aprender del error | Preparada localmente, pendiente de publicación |
-| 018 | Oportunidad para equivocarse y aprender | Preparada localmente, pendiente de publicación |
-| 019 | Compartir decisiones | Preparada localmente, pendiente de publicación |
-| 020 | Desempeño y desarrollo | Preparada localmente, pendiente de publicación |
+**Historial preservado:** el inventario anterior v2 se consulta [en el commit histórico](https://github.com/nkrikamo/RandyPublic/blob/e7cdb79241970628b828f956bafa0b2f87f01602/010_SucesionNextGenConnectors/UniversoDeSlides/R13B_Addendum/README.md), no como estado vigente.
+
+[Reglas AGENTS](../AGENTS.md) · [Inicio UniversoDeSlides](../README.md).
