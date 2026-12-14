@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Declara a tiempo">
+  <title>Declara a tiempo</title>
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#001EB4"/><stop offset="46%" stop-color="#001EB4"/><stop offset="100%" stop-color="#00005A"/>
+    </linearGradient>
+    <radialGradient id="silk"><stop offset="10%" stop-color="#44C8F5" stop-opacity=".19"/><stop offset="100%" stop-color="#44C8F5" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g id="COM07-ilustracion" inkscape:groupmode="layer" inkscape:label="Ilustración editable" transform="translate(664 127)" stroke-linecap="round" stroke-linejoin="round">
+    <g opacity="1"><circle cx="266" cy="222" r="224" fill="url(#silk)" stroke="none" stroke-width="0" opacity="0.84"/><path d="M65 131 H141 C184 131 214 165 247 205 L326 301 Q359 339 404 339 H463" fill="none" stroke="#FFFFFF" stroke-width="12" opacity="1"/><path d="M65 339 H140 C184 339 215 303 249 262 L326 166 Q355 132 402 131 H463" fill="none" stroke="#44C8F5" stroke-width="12" opacity="1"/><circle cx="67" cy="131" r="11" fill="#00005A" stroke="#44C8F5" stroke-width="6" opacity="1"/><circle cx="67" cy="339" r="11" fill="#00005A" stroke="#44C8F5" stroke-width="6" opacity="1"/><path d="M441 113 465 131 441 149 M441 321 465 339 441 357" fill="none" stroke="#FFFFFF" stroke-width="8" opacity="1"/><circle cx="267" cy="234" r="32" fill="#00005A" stroke="#FFBE00" stroke-width="8" opacity="1"/><line x1="267" y1="216" x2="267" y2="233" stroke="#FFBE00" stroke-width="7" opacity="1"/><circle cx="267" cy="248" r="4" fill="#FFBE00" stroke="none" stroke-width="0" opacity="1"/></g>
+  </g>
+</svg>

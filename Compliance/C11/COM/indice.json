@@ -1,0 +1,82 @@
+{
+  "schema": "c11.com-assets/1",
+  "projectId": "proj-minuto-compliance",
+  "sequenceId": "minuto-compliance-com",
+  "sceneId": "minuto-compliance-com-escena",
+  "version": "A",
+  "sourceRevision": "4ec10e333ab9776daa7aca11a41c5b013bb1416f61b65b7a722f69b1a3bd0010",
+  "canvasPx": [
+    1280,
+    720
+  ],
+  "audioMasterSha256": "7d462534ce911e903ac2e76e0bab2fc0058006833fd0a8c9fbf44bc9045c151e",
+  "audioMasterPcmSha256": "d62e744e2efb24c2ac32ea8dedcbd586a05bead645a6a405b2484cc5097b541a",
+  "audioMasterSampleCount": 2987743,
+  "orderedPlans": [
+    {
+      "planId": "pluma-6f959101-bab1-522e-b654-860a9d9ed4ac",
+      "ordinal": 1,
+      "path": "001-pluma-6f959101-bab1-522e-b654-860a9d9ed4ac/plano.json"
+    },
+    {
+      "planId": "pluma-5cf54b45-16a6-55ae-9cba-8c104541d478",
+      "ordinal": 2,
+      "path": "002-pluma-5cf54b45-16a6-55ae-9cba-8c104541d478/plano.json"
+    },
+    {
+      "planId": "pluma-9c512ae9-d784-57de-8311-6bd8d1a918dc",
+      "ordinal": 3,
+      "path": "003-pluma-9c512ae9-d784-57de-8311-6bd8d1a918dc/plano.json"
+    },
+    {
+      "planId": "pluma-c35065f7-8277-59d3-b8a0-e8b90ff14051",
+      "ordinal": 4,
+      "path": "004-pluma-c35065f7-8277-59d3-b8a0-e8b90ff14051/plano.json"
+    },
+    {
+      "planId": "pluma-165ee837-12b6-5cea-aace-0ad2bafd5a98",
+      "ordinal": 5,
+      "path": "005-pluma-165ee837-12b6-5cea-aace-0ad2bafd5a98/plano.json"
+    },
+    {
+      "planId": "pluma-c100e4a9-3346-55ef-a884-250e644f3dee",
+      "ordinal": 6,
+      "path": "006-pluma-c100e4a9-3346-55ef-a884-250e644f3dee/plano.json"
+    },
+    {
+      "planId": "pluma-fca31558-3e87-5e5f-955f-ddd63fa3b74b",
+      "ordinal": 7,
+      "path": "007-pluma-fca31558-3e87-5e5f-955f-ddd63fa3b74b/plano.json"
+    },
+    {
+      "planId": "pluma-77bf960b-745c-55df-ba58-6c31bb7eb5d8",
+      "ordinal": 8,
+      "path": "008-pluma-77bf960b-745c-55df-ba58-6c31bb7eb5d8/plano.json"
+    },
+    {
+      "planId": "pluma-05da2f94-495e-5c7c-97bd-ed4b20455a0a",
+      "ordinal": 9,
+      "path": "009-pluma-05da2f94-495e-5c7c-97bd-ed4b20455a0a/plano.json"
+    },
+    {
+      "planId": "pluma-98b545ea-cdf4-54d3-a7e0-684167fd9efd",
+      "ordinal": 10,
+      "path": "010-pluma-98b545ea-cdf4-54d3-a7e0-684167fd9efd/plano.json"
+    },
+    {
+      "planId": "pluma-dc564c12-8a4a-5c98-953a-64d241930c90",
+      "ordinal": 11,
+      "path": "011-pluma-dc564c12-8a4a-5c98-953a-64d241930c90/plano.json"
+    },
+    {
+      "planId": "pluma-cd4d0853-ea5a-5228-8c00-3d56df3c01f9",
+      "ordinal": 12,
+      "path": "012-pluma-cd4d0853-ea5a-5228-8c00-3d56df3c01f9/plano.json"
+    },
+    {
+      "planId": "pluma-ac35f41b-bf54-5df1-91a0-2869ae86a7c8",
+      "ordinal": 13,
+      "path": "013-pluma-ac35f41b-bf54-5df1-91a0-2869ae86a7c8/plano.json"
+    }
+  ]
+}

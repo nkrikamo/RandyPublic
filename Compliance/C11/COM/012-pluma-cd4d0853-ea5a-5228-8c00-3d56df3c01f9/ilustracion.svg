@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Importa cómo llegamos">
+  <title>Importa cómo llegamos</title>
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#001EB4"/><stop offset="46%" stop-color="#001EB4"/><stop offset="100%" stop-color="#00005A"/>
+    </linearGradient>
+    <radialGradient id="silk"><stop offset="10%" stop-color="#44C8F5" stop-opacity=".19"/><stop offset="100%" stop-color="#44C8F5" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g id="COM12-ilustracion" inkscape:groupmode="layer" inkscape:label="Ilustración editable" transform="translate(664 127)" stroke-linecap="round" stroke-linejoin="round">
+    <g opacity="1"><circle cx="273" cy="230" r="230" fill="url(#silk)" stroke="none" stroke-width="0" opacity="0.84"/><path d="M72 350 H116 L207 291 322 210 452 132" fill="none" stroke="#44C8F5" stroke-width="7" opacity="1"/><circle cx="93" cy="344" r="31" fill="#00005A" stroke="#FFFFFF" stroke-width="7" opacity="1"/><circle cx="194" cy="284" r="31" fill="#00005A" stroke="#FFFFFF" stroke-width="7" opacity="1"/><circle cx="299" cy="212" r="31" fill="#00005A" stroke="#FFFFFF" stroke-width="7" opacity="1"/><g opacity="1" transform="translate(80 337) scale(0.55)"><path d="M0 16 18 34 53 0" fill="none" stroke="#44C8F5" stroke-width="10" opacity="1"/></g><g opacity="1" transform="translate(181 277) scale(0.55)"><path d="M0 16 18 34 53 0" fill="none" stroke="#44C8F5" stroke-width="10" opacity="1"/></g><g opacity="1" transform="translate(286 205) scale(0.55)"><path d="M0 16 18 34 53 0" fill="none" stroke="#44C8F5" stroke-width="10" opacity="1"/></g><path d="M423 160 V61 H499 L475 88 498 115 H423" fill="#00005A" stroke="#FFFFFF" stroke-width="8" opacity="1"/><path d="M433 72 H481 L466 87 481 103 H433 Z" fill="#FFBE00" stroke="none" stroke-width="0" opacity="1"/><circle cx="452" cy="132" r="11" fill="#00005A" stroke="#FFBE00" stroke-width="6" opacity="1"/></g>
+  </g>
+</svg>

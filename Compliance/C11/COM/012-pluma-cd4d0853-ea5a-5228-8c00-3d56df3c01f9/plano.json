@@ -1,0 +1,84 @@
+{
+  "planId": "pluma-cd4d0853-ea5a-5228-8c00-3d56df3c01f9",
+  "order": 12,
+  "visualId": "c11-vis-e1feb5ab-4aa1-558a-9d1e-32999d701db3",
+  "background": {
+    "path": "../_compartidos/fondo.png",
+    "sourceLayerId": "c11-vis-e1feb5ab-4aa1-558a-9d1e-32999d701db3-fondo",
+    "sha256": "dff9e9a74d92e338765ed190a9332c90b9c04f3240af6230f008bb09be3abc11",
+    "dimensionsPx": [
+      1280,
+      720
+    ],
+    "placementPx": [
+      0,
+      0,
+      1280,
+      720
+    ]
+  },
+  "illustration": {
+    "path": "ilustracion.png",
+    "sourceLayerId": "c11-vis-e1feb5ab-4aa1-558a-9d1e-32999d701db3-derecha",
+    "layerId": "capa-visual-c78be5b5635afc2edc00077eb5de555e",
+    "pulseId": "pulso-visual-c78be5b5635afc2edc00077eb5de555e",
+    "sha256": "3ab24fcc8b80f0b9fd31f13356199ee5aa8eb4ead34f4ff6a825c74d6fccb850",
+    "dimensionsPx": [
+      459,
+      456
+    ],
+    "placementPx": [
+      708,
+      129,
+      459,
+      456
+    ],
+    "vector": {
+      "state": "present",
+      "path": "ilustracion.svg",
+      "sha256": "48b4b3b3614e22aa5a4f5341460eff566460d5cf61cf128ed78e9c74f2990966",
+      "viewBoxPx": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "placement": "already positioned on the full 1280x720 canvas; no second offset"
+    }
+  },
+  "screenText": {
+    "layerId": "capa-7101583d-b225-546a-a5e3-70427579d1bb",
+    "pulseId": "pulso-e6633fa8-145a-53f4-a633-a5553282a9ff",
+    "placementPx": [
+      72,
+      170,
+      465,
+      380
+    ],
+    "textIncluded": false
+  },
+  "voice": {
+    "path": "voz-A.wav",
+    "literalPath": "locucion.txt",
+    "literalSha256": "74ce4a59083a10e5ddd0adc1ab851f2183dd2d82309977fd0adef52bcab41715",
+    "sha256": "7e1fd545331c389dde1057470e2c22545fd9149a8bc8be038e23eba9f9d8767e",
+    "pcmSha256": "e1d656db4fe46dddb17cb2cc9a063270e051431019672cc84fc7b9f03a0c18b1",
+    "format": "PCM s16le mono",
+    "rateHz": 44100,
+    "inSample": 2615580,
+    "speechEndSampleExclusive": 2857021,
+    "outSampleExclusive": 2862313,
+    "silenceTailSamples": 5292
+  },
+  "clock": {
+    "nativeTechnicalRangeMsHalfOpen": [
+      59310,
+      64905
+    ],
+    "premiereRange30fpsHalfOpen": [
+      1779,
+      1947
+    ],
+    "editorialAlignmentState": "proposed"
+  }
+}

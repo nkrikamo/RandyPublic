@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Somos íntegros">
+  <title>Somos íntegros</title>
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#001EB4"/><stop offset="46%" stop-color="#001EB4"/><stop offset="100%" stop-color="#00005A"/>
+    </linearGradient>
+    <radialGradient id="silk"><stop offset="10%" stop-color="#44C8F5" stop-opacity=".19"/><stop offset="100%" stop-color="#44C8F5" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g id="COM03-ilustracion" inkscape:groupmode="layer" inkscape:label="Ilustración editable" transform="translate(664 127)" stroke-linecap="round" stroke-linejoin="round">
+    <g opacity="1"><circle cx="265" cy="225" r="218" fill="url(#silk)" stroke="none" stroke-width="0" opacity="0.84"/><path d="M122 120 H216 L235 140 V301 L212 322 H122 L101 301 V140 Z" fill="#00005A" stroke="#FFFFFF" stroke-width="8" opacity="1"/><path d="M312 120 H406 L427 140 V301 L405 322 H313 L291 301 V140 Z" fill="#00005A" stroke="#44C8F5" stroke-width="8" opacity="1"/><path d="M122 169 H213 M122 274 H213 M313 169 H405 M313 274 H405" fill="none" stroke="#44C8F5" stroke-width="5" opacity="1"/><g opacity="1" transform="translate(139 197) scale(1.12)"><path d="M0 16 18 34 53 0" fill="none" stroke="#FFFFFF" stroke-width="10" opacity="1"/></g><g opacity="1" transform="translate(329 197) scale(1.12)"><path d="M0 16 18 34 53 0" fill="none" stroke="#44C8F5" stroke-width="10" opacity="1"/></g><path d="M265 113 V328" fill="none" stroke="#44C8F5" stroke-width="5" opacity="0.68" stroke-dasharray="6 18"/><circle cx="265" cy="219" r="12" fill="#FFBE00" stroke="none" stroke-width="0" opacity="1"/></g>
+  </g>
+</svg>

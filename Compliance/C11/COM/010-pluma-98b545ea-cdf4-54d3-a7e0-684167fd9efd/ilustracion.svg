@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Eleva tu voz">
+  <title>Eleva tu voz</title>
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#001EB4"/><stop offset="46%" stop-color="#001EB4"/><stop offset="100%" stop-color="#00005A"/>
+    </linearGradient>
+    <radialGradient id="silk"><stop offset="10%" stop-color="#44C8F5" stop-opacity=".19"/><stop offset="100%" stop-color="#44C8F5" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g id="COM10-ilustracion" inkscape:groupmode="layer" inkscape:label="Ilustración editable" transform="translate(664 127)" stroke-linecap="round" stroke-linejoin="round">
+    <g opacity="1"><circle cx="269" cy="222" r="211" fill="url(#silk)" stroke="none" stroke-width="0" opacity="0.84"/><g opacity="1" transform="translate(94 296) scale(0.74)"><path d="M17 0 H131 Q148 0 148 17 V67 Q148 84 131 84 H64 L37 105 V84 H17 Q0 84 0 67 V17 Q0 0 17 0 Z" fill="#00005A" stroke="#44C8F5" stroke-width="8" opacity="1"/></g><g opacity="1" transform="translate(180 189) scale(0.88)"><path d="M17 0 H131 Q148 0 148 17 V67 Q148 84 131 84 H64 L37 105 V84 H17 Q0 84 0 67 V17 Q0 0 17 0 Z" fill="#00005A" stroke="#FFFFFF" stroke-width="8" opacity="1"/></g><g opacity="1" transform="translate(282 67) scale(1.13)"><path d="M17 0 H131 Q148 0 148 17 V67 Q148 84 131 84 H64 L37 105 V84 H17 Q0 84 0 67 V17 Q0 0 17 0 Z" fill="#00005A" stroke="#44C8F5" stroke-width="8" opacity="1"/></g><path d="M325 115 Q334 101 343 115 T361 115 T379 115 T397 115" fill="none" stroke="#FFFFFF" stroke-width="7" opacity="1"/><path d="M97 245 C115 204 142 184 172 176 M251 154 C261 127 280 106 298 92" fill="none" stroke="#44C8F5" stroke-width="5" opacity="0.65"/><path d="M381 53 V27 M402 59 422 39" fill="none" stroke="#FFBE00" stroke-width="6" opacity="1"/></g>
+  </g>
+</svg>

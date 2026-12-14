@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Un canal protegido">
+  <title>Un canal protegido</title>
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#001EB4"/><stop offset="46%" stop-color="#001EB4"/><stop offset="100%" stop-color="#00005A"/>
+    </linearGradient>
+    <radialGradient id="silk"><stop offset="10%" stop-color="#44C8F5" stop-opacity=".19"/><stop offset="100%" stop-color="#44C8F5" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g id="COM11-ilustracion" inkscape:groupmode="layer" inkscape:label="Ilustración editable" transform="translate(664 127)" stroke-linecap="round" stroke-linejoin="round">
+    <g opacity="1"><circle cx="265" cy="233" r="223" fill="url(#silk)" stroke="none" stroke-width="0" opacity="0.84"/><g opacity="1" transform="translate(100 140) scale(1.44)"><path d="M17 0 H131 Q148 0 148 17 V67 Q148 84 131 84 H64 L37 105 V84 H17 Q0 84 0 67 V17 Q0 0 17 0 Z" fill="#00005A" stroke="#44C8F5" stroke-width="8" opacity="1"/></g><path d="M137 191 H258 M137 219 H230" fill="none" stroke="#FFFFFF" stroke-width="8" opacity="1"/><g opacity="1" transform="translate(239 170) scale(0.97)"><path d="M0 0 C34 0 62 -13 94 -32 C121 -14 150 0 187 0 V76 C187 136 151 172 94 199 C39 172 0 136 0 76 Z" fill="#00005A" stroke="#FFFFFF" stroke-width="8" opacity="1"/></g><rect x="297" y="240" width="65" height="60" rx="10" fill="#00005A" stroke="#FFBE00" stroke-width="7" opacity="1"/><path d="M310 240 V223 C310 195 349 195 349 223 V240" fill="none" stroke="#FFBE00" stroke-width="7" opacity="1"/><circle cx="329" cy="269" r="5" fill="#FFBE00" stroke="none" stroke-width="0" opacity="1"/></g>
+  </g>
+</svg>
