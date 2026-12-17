@@ -4,3 +4,9 @@ En Everything: Tools → Options → Advanced → custom_open_commands.
 Sustituye las dos rutas de ejemplo por las de tu equipo. Conserva los comandos que ya tengas.
 
 [{"name":"Abrir en Archie","include_folders":true,"include_files":false,"command":"\"C:\\Ruta\\AutoHotkey.exe\" \"C:\\Ruta\\Archie AutoHotkey.ahk\" --archie-window \"%1\""}]
+
+Si usas el menú básico con las extensiones del Explorador apagadas, «Abrir en Archie» aparece ahí desde Everything 1.5.0.1408a. Revisa Help → About y prueba sobre una carpeta. No hace falta reactivar las extensiones.
+
+En el otro sentido, deja el proceso de escritorio de Everything abierto (puede estar oculto); el servicio de indexación por sí solo no basta para que Archie consulte el índice.
+
+Historial oficial de Voidtools: https://www.voidtools.com/forum/viewtopic.php?t=9787
