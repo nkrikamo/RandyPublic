@@ -1,0 +1,6 @@
+EVERYTHING 1.5a → ABRIR EN ARCHIE AHK
+
+En Everything: Tools → Options → Advanced → custom_open_commands.
+Sustituye las dos rutas de ejemplo por las de tu equipo. Conserva los comandos que ya tengas.
+
+[{"name":"Abrir en Archie","include_folders":true,"include_files":false,"command":"\"C:\\Ruta\\AutoHotkey.exe\" \"C:\\Ruta\\Archie AutoHotkey.ahk\" --archie-window \"%1\""}]
