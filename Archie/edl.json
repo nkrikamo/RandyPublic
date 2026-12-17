@@ -1,0 +1,9 @@
+{
+  "schema": "archie-edl-1",
+  "actions": [
+    {
+      "op": "create_empty",
+      "path": "C:/hola.txt"
+    }
+  ]
+}
